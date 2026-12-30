@@ -1,0 +1,5 @@
+# Original screenshots and local/private materials are not deployable assets.
+images/
+.env
+.env.*
+*.log
